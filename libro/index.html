@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://*.workers.dev; form-action 'none'; base-uri 'none'"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Un cuadro de Van Gogh, dieciocho colores y un libro que se escribe poco a poco. Por Pablo Domínguez."><meta property="og:title" content="Libro en marcha · Pablo Domínguez"><meta property="og:description" content="Un cuadro de Van Gogh, dieciocho colores y un libro que se escribe poco a poco."><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light dark"><title>Libro en marcha · Pablo Domínguez</title>
+<style>
+:root{--bg:#f6f4ef;--surface:#fff;--line:#e2e0db;--text:#1b1b1b;--muted:#5a5a5a;--accent:#1c3d5a;--radius:14px;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1115;--surface:#1b1f27;--line:#343842;--text:#e8e6e3;--muted:#b6b6b6;--accent:#a7c8fc;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;color:var(--text);background:var(--bg);font:1rem/1.6 system-ui,sans-serif}.bar{border-bottom:1px solid var(--line);background:var(--surface)}.nav{max-width:70rem;margin:auto;padding:.95rem clamp(1.2rem,4vw,2.4rem);display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}.name{font-weight:650;color:var(--text);text-decoration:none}.name:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.badge{color:var(--muted);font-size:.875rem}.measure{max-width:48rem;margin:auto;padding:clamp(2rem,6vw,4.6rem) clamp(1.2rem,4vw,2.4rem) 2rem}.eyebrow{font-weight:650;color:var(--accent);font-size:.92rem;margin:0 0 .4rem}.intro h1{font:500 clamp(3rem,9vw,5.25rem)/1.02 Georgia,serif;letter-spacing:-.043em;margin:0 0 .6rem}.author{color:var(--muted);font-size:.92rem;margin:0 0 1.65rem}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.65rem,2vw,1.3rem);margin:0 0 2.2rem}.pair figure{margin:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow:hidden}.pair img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;display:block;background:var(--line)}.pair figcaption{padding:.55rem .65rem;font-size:.875rem;color:var(--muted);line-height:1.35}.prose p{font:clamp(1.13rem,2.3vw,1.29rem)/1.68 Georgia,serif;margin:0 0 1.15em;text-wrap:pretty}.foot{border-block-start:1px solid var(--line);color:var(--muted);font-size:.875rem;margin:2.2rem 0 0;padding-top:1.2rem}@media print{.bar,.foot{display:none}body{background:white;color:black}.measure{padding:0}.pair{break-inside:avoid;max-width:25rem}}
+
+.pair {margin-bottom:1.55rem}.pair img{max-block-size:clamp(10rem,36vw,17rem);background:var(--surface)}.expanded{margin-top:1.7rem;border-top:1px solid var(--line);padding-top:1.05rem}.expanded summary{cursor:pointer;display:list-item;width:fit-content;color:var(--accent);font-weight:650;padding:.55rem .1rem}.expanded summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.expanded[open] .prose{margin-top:1rem}
+
+.read-end{display:block;height:2px}.interaction{margin-top:2.5rem;padding-top:1.55rem;border-top:1px solid var(--line)}.interaction h2{font:500 clamp(1.9rem,6vw,2.7rem)/1.1 Georgia,serif;margin:0 0 .45rem}.panel-copy,.test-note{font-size:.92rem;color:var(--muted);max-width:65ch}.test-note{border-left:3px solid var(--accent);padding:.25rem .75rem}.primary{font:inherit;font-weight:650;padding:.55rem .95rem;border:1px solid transparent;border-radius:8px;background:var(--accent);color:var(--surface);cursor:pointer}.primary:disabled{opacity:.55;cursor:default}.primary:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.live{font-size:.9rem;color:var(--muted);margin:.35rem 0}.live:empty{margin:0}.action-card{border:1px solid var(--line);border-radius:var(--radius);padding:.85rem 1rem;margin-top:1rem;background:var(--surface)}.action-card summary{font-weight:650;cursor:pointer;color:var(--accent)}form{margin-top:1rem}form label{display:block;font-size:.92rem;font-weight:650;margin-bottom:.3rem}form label span{font-weight:400;color:var(--muted)}input,textarea{width:100%;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:.5rem}textarea{resize:vertical}.form-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr));gap:.75rem;margin:.75rem 0 1rem}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.metrics div{background:var(--bg);border-radius:8px;padding:.55rem}.metrics dt{font-size:.875rem;line-height:1.35}.metrics dd{font-weight:650;font-size:1.35rem;margin:0}.inbox{margin:0;padding:0;list-style:none}.inbox li{border-top:1px solid var(--line);padding:.5rem 0;overflow-wrap:anywhere}.inbox li p{white-space:pre-wrap;margin:.15rem 0}.owner h3{margin-bottom:.5rem}@media print{.interaction,.owner{display:none}}
+
+.book-byline{display:flex;flex-wrap:wrap;align-items:center;gap:0 .65rem;margin-bottom:1.05rem}
+.reading-tools{display:inline-flex;align-items:center;gap:.62rem;white-space:nowrap}
+.read-later{position:relative}
+.read-later summary{display:flex;align-items:center;min-height:44px;list-style:none;padding-inline:.18rem;color:var(--accent);font-size:.875rem;cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
+.read-later summary::-webkit-details-marker{display:none}
+.read-later summary:focus-visible,.download-choices a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.download-choices{position:absolute;inset-block-start:100%;inset-inline-end:0;z-index:5;min-width:10.35rem;max-width:calc(100vw - 2.4rem);padding:.25rem;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.download-choices a{display:flex;align-items:center;gap:.22rem;min-height:44px;padding:.4rem .55rem;border-radius:4px;color:var(--accent);font-size:.875rem;text-decoration:none}
+.download-choices a:hover{background:var(--bg)}
+@media print{.read-later{display:none}}
+
+.book-nav{max-width:48rem;margin:0 auto;padding:.85rem clamp(1.2rem,4vw,2.4rem) 0;display:flex;flex-wrap:wrap;gap:.45rem}
+.book-nav a{min-height:44px;display:inline-flex;align-items:center;padding:.3rem .85rem;color:var(--accent);border:1px solid var(--line);border-radius:8px;text-decoration:none}
+.book-nav a[aria-current="page"]{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+.book-nav a[href="#color-9"]{font-size:max(19px,1.1875rem);font-weight:750}
+.book-nav a[href="#color-9"][aria-current="page"]{background:#7392ca;color:#fff;border-color:#7392ca}
+.book-nav a:focus-visible,.continue a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.book-section[hidden]{display:none}
+.chapter-photo{margin:0 0 1.55rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow:hidden}
+.chapter-photo img{width:100%;height:auto;max-height:clamp(15rem,58vw,28rem);object-fit:contain;display:block}
+.chapter-photo figcaption{padding:.55rem .65rem;font-size:.875rem;color:var(--muted)}
+.chapter-intro h1{font-size:clamp(2.6rem,8vw,4.7rem)}
+.continue a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);text-underline-offset:.2em}
+@media print{.book-nav,.continue{display:none}.chapter-photo{max-width:25rem;break-inside:avoid}}
+.write-note{margin-top:.25rem}
+.write-note summary{display:flex;align-items:center;width:fit-content;min-height:44px;color:var(--accent);cursor:pointer;font-size:.92rem;text-decoration:underline;text-underline-offset:.18em;list-style:none}
+.write-note summary::-webkit-details-marker{display:none}
+.write-note[open] form{max-width:65ch;margin-top:.35rem}
+ .book-nav a[href="#color-6"][aria-current="page"]{background:#405b77;color:#fff;border-color:#405b77}
+.chapter-links{display:flex;flex-wrap:wrap;column-gap:1.15rem}
+</style></head>
+<body><header class="bar"><div class="nav"><span class="name">Pablo Domínguez</span><span class="badge">Libro en marcha</span></div></header>
+<nav class="book-nav" aria-label="Capítulos del libro"><a href="#prologo">Prólogo</a><a href="#color-9">Color 9</a><a href="#color-6">Color 6</a></nav><main class="measure"><section class="book-section" id="prologo" aria-labelledby="book-title"><article aria-labelledby="book-title"><header class="intro"><p class="eyebrow">Libro en marcha</p><h1 id="book-title">Prólogo</h1><div class="author book-byline"><span>Pablo Domínguez</span><div class="reading-tools"><span class="read-time">1 min de lectura</span><details class="read-later"><summary>Leer después</summary><div class="download-choices"><a href="assets/Prologo.pdf" download="Prologo.pdf">Descargar PDF</a><a href="assets/Prologo-Kindle.epub" download="Prologo-Kindle.epub">Para Kindle <span>(EPUB)</span></a></div></details></div></div></header>
+<div class="pair"><figure><img src="assets/lienzo-inicial.jpg" width="600" height="800" alt="Lienzo numerado sin pintar sobre un caballete, con los pinceles y los dieciocho botes en la mesa"><figcaption>El lienzo antes del primer color.</figcaption></figure><figure><img src="assets/referencia-van-gogh.jpg" width="600" height="800" alt="Imagen de referencia de la terraza iluminada y el cielo azul de Van Gogh"><figcaption>La imagen de referencia del kit.</figcaption></figure></div>
+<div class="prose short" id="brief-text"><p>Antes de abrir un bote de pintura, puse el lienzo sin pintar al lado de la imagen de cómo debía quedar. En uno solo había líneas y números. En la otra ya se veía la terraza iluminada bajo el cielo azul de Van Gogh. Entre los dos tenía dieciocho colores y una pregunta: ¿por dónde empiezo?</p>
+<p>Podía ir del uno al dieciocho, pero preferí mirar el cuadro acabado y pensar qué color haría que la escena empezara a verse antes. Así empecé por el nueve, en el cielo. Para ordenar los siguientes me ayudé de la IA: le enseñaba el avance y le pedía una sugerencia. La idea era no tardar más en decidir que en pintar. Tenía un plan, pero cada vez que añadía un color volvía a mirar el cuadro antes de seguir.</p>
+<p>No empecé a pintar para escribir un libro. Llevaba tiempo escribiendo sobre lo que aprendía en el trabajo y, cada vez más, sobre lo que me iba pasando fuera de él. Algunos de esos aprendizajes ya estaban en la carta que escribí al Pablo que entró en BBVA diez años antes. Otros venían de una conversación o de un día cualquiera. La idea de juntarlos en un libro llegó mientras pintaba.</p>
+<p>Cada capítulo lleva el número de un color, y las fotos siguen el orden en que lo fui pintando. Por eso el libro empieza por el nueve.</p></div><details class="expanded" id="full-prologue"><summary>Leer el prólogo completo</summary><div class="prose long" id="full-text"><p>Tenía delante dos versiones del mismo cuadro. Una estaba sobre un caballete pequeño: un lienzo sin pintar, lleno de líneas y números que, vistos de cerca, parecían no tener mucho que ver entre sí. La otra era una imagen de cómo debía quedar: una terraza iluminada, unas mesas en la calle y, por encima de los edificios, el cielo azul de Van Gogh. Sobre la mesa tenía dos pinceles y dieciocho botes de pintura, numerados del uno al dieciocho. Lo primero que hice no fue abrir el bote número uno. Fue poner el lienzo y la imagen uno al lado del otro y pensar en todo lo que tenía que hacer entre medias.</p>
+<p>Podía ir del uno al dieciocho. Era un orden fácil de recordar y, si rellenaba todas las zonas, acabaría llegando al mismo cuadro. Pero me interesaba otra cosa: si iba a pintar un rato hoy y otro rato otro día, ¿qué partes tenía sentido hacer primero para que, al acabar cada sesión, se viera algo más que un puñado de casillas rellenas? Miré qué colores ocupaban más superficie, cuáles iban juntos y en qué momento empezaría a distinguir de verdad la escena. El nueve me permitía empezar a ver el cielo. Después, con el seis, podía darle continuidad. Y al pasar al uno, el amarillo de la terraza empezaba a cambiar la lectura del cuadro entero. De golpe, además de un cielo, había un sitio debajo.</p>
+<p>Vamos, que acabé haciéndome un pequeño <em>roadmap</em> para pintar un Van Gogh. Supongo que se me nota el oficio. Para establecer el orden me ayudé de la IA: le enseñaba cómo iba el cuadro y le pedía que me sugiriera qué color podía aportar más en la siguiente sesión. La idea era no tardar más en decidir que en pintar. Eso me daba un plan sin tener que obedecerlo hasta el final. Cuando ya había dado un color, volvía a mirar. A veces seguía con el que tenía previsto; otras veía una zona que, antes de pintar, no me había parecido tan importante. También podía quedarme buscando todos los huecos diminutos de un número entre los adoquines o pasar al siguiente color y volver a ellos más adelante. Terminar un número y hacer avanzar el cuadro no siempre eran la misma cosa.</p>
+<p>Eso es lo que más me interesa de aquel primer rato frente al lienzo. Los números servían, y mucho: sin ellos no habría sabido qué color poner en cada sitio. El error habría sido dar por hecho que, además, me decían en qué orden tenía que hacerlo. No cambié el orden por llevar la contraria. Lo cambié porque, después de mirar dónde quería llegar, encontré una manera de avanzar que me parecía mejor. Una vez que empezaba a verse el resultado de una decisión, podía tomar la siguiente con algo más de información que la primera. Parece una tontería cuando hablamos de dieciocho botes de pintura. A mí me ha costado bastante más darme cuenta de cuándo hago lo contrario fuera de ese rato: seguir un orden que ya venía dado sin pararme a pensar si todavía sirve para lo que quiero hacer.</p>
+<p>Y aquí conviene aclarar algo: yo no empecé a pintar para escribir un libro. Llevaba tiempo dándole vueltas a la idea de escribir algo más largo que un artículo, pero el cuadro iba por su lado. Empecé a pintarlo, fui haciendo fotos del avance y, un día, mientras pintaba, se me ocurrió que ahí tenía una manera de contar cosas que llevaba años intentando poner por escrito. Algunas ya habían salido en LinkedIn. La más reciente fue una carta al Pablo que entró en BBVA diez años antes, sobre lo que me había pasado desde entonces y sobre algunas cosas que me habría gustado entender un poco antes. Otras venían de conversaciones, de lo que iba ocurriendo a mi alrededor o de un día cualquiera en casa. Durante mucho tiempo casi siempre escribí de lo que aprendía en el trabajo. Últimamente me interesa también lo que pasa cuando intento usar fuera de él algo que aprendí allí, o al revés.</p>
+<p>Así que el cuadro le dio al libro una forma que hasta entonces no tenía. Cada capítulo parte de uno de esos aprendizajes y lleva el número del color que le toca en la secuencia de pintura. El orden no es el de los botes ni el de los años en que ocurrieron las historias. Es el recorrido del lienzo. Y como quiero escribir y publicar el libro poco a poco, las fotos no van a enseñar solo el antes y el después. Van a enseñar también lo que normalmente se queda fuera: ese punto en el que ya se ve por dónde va el cuadro, aunque todavía queden números a la vista.</p>
+<p>Por eso el primer capítulo es el nueve. Fue el color que elegí para empezar y, en la primera foto en la que hay pintura, el cielo apenas ocupa un trozo del lienzo. Todavía no hay terraza. Pero ya hay algo que antes no estaba.</p></div></details></article><section class="interaction" aria-labelledby="share-title">
+  <h2 id="share-title">Deja tu pincelada</h2>
+  <p class="panel-copy">Tu reacción me llega por correo, sin nombre ni dirección. No hay un contador público.</p>
+  <p id="feedback-unavailable" class="panel-copy" hidden>Las reacciones y los mensajes aún no están disponibles.</p>
+  <noscript><p class="panel-copy">Activa JavaScript para reaccionar o dejar un mensaje.</p></noscript>
+  <button class="primary" type="button" id="leave-paint" disabled><span aria-hidden="true">👍</span> Me ha gustado</button>
+  <p id="reaction-status" role="status" class="live"></p>
+  <details class="write-note">
+    <summary>Escribir a Pablo</summary>
+    <form id="message-form">
+      <label for="reader-message">Tu mensaje</label>
+      <textarea id="reader-message" required maxlength="1000" rows="4" placeholder="¿Qué te llevas de la lectura? ¿Qué mejorarías?"></textarea>
+      <div class="form-pair">
+        <div><label for="reader-name">Nombre <span>(opcional)</span></label><input id="reader-name" type="text" maxlength="80" autocomplete="off"></div>
+        <div><label for="reader-email">Correo para responder <span>(opcional)</span></label><input id="reader-email" type="email" inputmode="email" maxlength="200" autocomplete="off"></div>
+      </div>
+      <div hidden aria-hidden="true"><label for="website">Deja este campo vacío</label><input id="website" name="website" type="text" autocomplete="off" tabindex="-1"></div>
+      <p class="panel-copy">Recibo tu mensaje por correo. El nombre y tu correo son opcionales; solo los usaré para responderte.</p>
+      <button class="primary" id="send-note" type="submit" disabled>Enviar mensaje</button>
+      <p class="live" role="status" id="message-status"></p>
+    </form>
+  </details>
+  
+</section>
+<p class="continue"><a href="#color-9">Seguir con Color 9 →</a></p></section><section class="book-section" id="color-9" aria-labelledby="color9-title">
+<article aria-labelledby="color9-title"><header class="intro chapter-intro"><p class="eyebrow">Capítulo 1 · Color 9</p><h1 id="color9-title">La ilusión de empezar</h1>
+<div class="author book-byline"><span>Pablo Domínguez</span><div class="reading-tools"><span class="read-time">1 min de lectura</span><details class="read-later"><summary>Leer después</summary><div class="download-choices"><a href="assets/Color-9.pdf" download="Color-9.pdf">Descargar PDF</a><a href="assets/Color-9-Kindle.epub" download="Color-9-Kindle.epub">Para Kindle <span>(EPUB)</span></a></div></details></div></div></header>
+<figure class="chapter-photo"><img src="assets/color-9.jpg" width="1200" height="900" alt="Lienzo numerado con el primer color azul en una parte del cielo"><figcaption>El lienzo después de pintar el nueve.</figcaption></figure>
+<div class="prose short" id="color9-brief-text"><p>El nueve fue el primer color que pinté. Al mirar la foto del cuadro terminado, me pareció un buen sitio por donde empezar. Al volver a ver la primera foto, lo que recuerdo son las ganas que tenía de abrir otro bote.</p>
+<p>A veces no perdemos la ilusión por algo. Lo que perdemos, casi sin darnos cuenta, es la parte que más disfrutábamos. Piensa en alguien a quien le gusta cocinar. Sigue preparando la cena cada día, mirando qué queda en la nevera y qué puede dejar hecho para mañana. Pero ¿cuándo fue la última vez que probó una receta por simple curiosidad? No ha dejado de cocinar. Ha dejado de hacer la parte que le hacía disfrutar.</p>
+<p>A mí me pasó con la tecnología. Había ido dedicando más tiempo a gestionar equipos y apenas me sentaba ya con un problema técnico a ver cómo resolverlo. Cuando surgió la oportunidad de entrar en BBVA, me hizo muchísima ilusión volver a hacer eso. Pasé varias entrevistas y me daba miedo tener que ganarme de nuevo la confianza de gente que no me conocía. Tenía ganas y tenía miedo. Me acuerdo de las dos cosas.</p>
+<p>Desde entonces, cuando noto que voy en automático, intento hacerme una pregunta antes de pensar en cambiarlo todo: <strong>¿qué hacía antes que me gustaba y que ahora apenas hago?</strong></p></div>
+<details class="expanded" id="color9-full-prologue"><summary>Leer el capítulo completo</summary><div class="prose long" id="color9-full-text"><p>Para elegir el primer color miré la foto del cuadro terminado. Quería empezar por un color que ya cambiara algo en el lienzo, aunque quedara casi todo por pintar. Así llegué al nueve. Y al pensar qué contar con ese primer color, me acordé de la ilusión que me hizo volver a trabajar de cerca con la tecnología. Hacía tiempo que no trabajaba así, y las ganas que tenía de volver me hicieron ver cuánto lo había echado de menos.</p>
+<p>Cuando algo deja de hacernos ilusión, no siempre es porque haya dejado de importarnos. A veces seguimos haciendo lo mismo de siempre, pero hemos dejado de hacer justo la parte que más disfrutábamos. Y como ha ocurrido poco a poco, cuesta darse cuenta. A mí me ayuda una pregunta más concreta que «¿qué quiero hacer con mi vida?»: <strong>¿qué hacía antes que me gustaba y que ahora apenas hago?</strong></p>
+<p>Piensa en alguien a quien le gusta cocinar. Durante la semana sigue cocinando, pero casi siempre con prisa, mirando qué queda en la nevera y qué puede dejar hecho para mañana. Si le preguntas cuándo fue la última vez que probó una receta por simple curiosidad, quizá tenga que pensarlo. No ha dejado de cocinar. Lo que casi ha desaparecido es el rato de probar algo sin saber muy bien cómo va a salir. Y ese rato era parte de lo que le gustaba.</p>
+<p>A mí me pasó algo parecido con la tecnología. En mis trabajos anteriores había ido dedicando más tiempo a gestionar equipos. Me gustaba trabajar con personas y aprendí mucho haciéndolo, pero cada vez tenía menos ocasiones de sentarme con un problema técnico y entender por qué algo no funcionaba como esperábamos. Seguía trabajando en tecnología. Lo que había cambiado era lo cerca que estaba de ella en el día a día.</p>
+<p>Por eso me hizo tanta ilusión el puesto que me ofrecieron en BBVA. Iba a volver a trabajar de cerca con la tecnología, en un sitio donde las preguntas que me interesaban tenían consecuencias muy concretas. ¿Qué pasa cuando falla un sistema? ¿Cómo consigues que responda mejor sin disparar el coste? ¿En qué nota el cliente que lo has mejorado? Me apetecía volver a hacerme esas preguntas y tener cerca a gente de la que podía aprender. Y había un detalle que me impresionó especialmente: tenían un campus de formación solo para empleados. Me acuerdo de lo que me llamó la atención que hubiera un sitio así, dedicado a que la gente siguiera aprendiendo mientras trabajaba.</p>
+<p>También me acuerdo de las entrevistas. Pasé varias para entrar y, mientras esperaba que me dijeran que sí, pensaba en lo que suponía empezar en otro sitio. En los trabajos anteriores me había costado tiempo ganarme la confianza de la gente. La experiencia me la llevaba conmigo, pero en el banco todavía no sabían cómo trabajaba. Y podía pasar que, después de todo, el puesto no fuera lo que yo esperaba. Ahora, con las cartas boca arriba, me resulta muy fácil decir que salió bien. En aquel momento tenía muchísimas ganas y también miedo.</p>
+<p>El cambio a arquitectura de soluciones vino después, cuando ya llevaba un tiempo en BBVA. Ese cambio de rol no lo elegí yo. Me adapté. Hasta entonces, cuando pensaba en un cambio profesional, pensaba sobre todo en lo que había supuesto entrar en el banco. Al pasar a arquitectura vi que también podía encontrarme con un trabajo distinto dentro de la misma empresa. Y al hacer balance de mis primeros cuatro años, de todas las cosas que podía contar, terminé hablando de los cursos que había hecho. Para entonces, además, había pasado por aquel campus que tanto me había impresionado, primero como alumno y luego como formador. Eso dice bastante de lo que me había hecho ilusión desde el principio.</p>
+<p>Lo que me quedó de todo aquello no fue que haya que cambiar de trabajo para recuperar las ganas. Fue aprender a distinguir entre estar cansado de lo que hago y echar de menos algo que he dejado de hacer. Cuando noto que voy en automático, intento acordarme de la última vez que me quedé un rato más con algo, no porque me lo pidieran, sino porque quería ver cómo acababa. A veces eso ya me da una pista de qué merece volver a tener sitio en mi semana.</p>
+<p>En la primera foto del cuadro, el nueve ocupa solo una parte del cielo. Todavía no hay terraza ni mesas. Hice la foto y pregunté por dónde seguir. Lo que me gusta de verla ahora es que me acuerdo de las ganas que tenía de abrir otro bote.</p></div></details>
+</article><section class="interaction" aria-labelledby="color9-share-title">
+  <h2 id="color9-share-title">Deja tu pincelada</h2>
+  <p class="panel-copy">Tu reacción me llega por correo, sin nombre ni dirección. No hay un contador público.</p>
+  <p id="color9-feedback-unavailable" class="panel-copy" hidden>Las reacciones y los mensajes aún no están disponibles.</p>
+  <noscript><p class="panel-copy">Activa JavaScript para reaccionar o dejar un mensaje.</p></noscript>
+  <button class="primary" type="button" id="color9-leave-paint" disabled><span aria-hidden="true">👍</span> Me ha gustado</button>
+  <p id="color9-reaction-status" role="status" class="live"></p>
+  <details class="write-note">
+    <summary>Escribir a Pablo</summary>
+    <form id="color9-message-form">
+      <label for="color9-reader-message">Tu mensaje</label>
+      <textarea id="color9-reader-message" required maxlength="1000" rows="4" placeholder="¿Qué te llevas de la lectura? ¿Qué mejorarías?"></textarea>
+      <div class="form-pair">
+        <div><label for="color9-reader-name">Nombre <span>(opcional)</span></label><input id="color9-reader-name" type="text" maxlength="80" autocomplete="off"></div>
+        <div><label for="color9-reader-email">Correo para responder <span>(opcional)</span></label><input id="color9-reader-email" type="email" inputmode="email" maxlength="200" autocomplete="off"></div>
+      </div>
+      <div hidden aria-hidden="true"><label for="color9-website">Deja este campo vacío</label><input id="color9-website" name="website" type="text" autocomplete="off" tabindex="-1"></div>
+      <p class="panel-copy">Recibo tu mensaje por correo. El nombre y tu correo son opcionales; solo los usaré para responderte.</p>
+      <button class="primary" id="color9-send-note" type="submit" disabled>Enviar mensaje</button>
+      <p class="live" role="status" id="color9-message-status"></p>
+    </form>
+  </details>
+  
+</section>
+<p class="continue chapter-links"><a href="#prologo">Volver al prólogo</a><a href="#color-6">Seguir con Color 6 →</a></p></section><section class="book-section" id="color-6" aria-labelledby="color6-title">
+<article aria-labelledby="color6-title"><header class="intro chapter-intro"><p class="eyebrow">Capítulo 2 · Color 6</p><h1 id="color6-title">Que les sirva mañana</h1>
+<div class="author book-byline"><span>Pablo Domínguez</span><div class="reading-tools"><span class="read-time">1 min de lectura</span><details class="read-later"><summary>Leer después</summary><div class="download-choices"><a href="assets/Color-6.pdf" download="Color-6.pdf">Descargar PDF</a><a href="assets/Color-6-Kindle.epub" download="Color-6-Kindle.epub">Para Kindle <span>(EPUB)</span></a></div></details></div></div></header>
+<figure class="chapter-photo"><img src="assets/color-6.jpg" width="900" height="1200" alt="Lienzo numerado con dos tonos de azul ya pintados en el cielo"><figcaption>El lienzo después de añadir el seis.</figcaption></figure>
+<div id="color6-brief-text" class="prose short"><p>En mis primeras clases me preocupaba no quedarme en blanco. Años después, cuando di un taller sobre el móvil, me preocupaba otra cosa: que alguien pudiera usar al día siguiente algo de lo que habíamos visto.</p>
+<p>Empecé a dar formación en el campus de BBVA, donde hasta entonces me había visto como alumno. Me preparaba muchísimo. Quería hacerlo bien y, con los nervios, estaba más pendiente de cómo me estaba saliendo que de comprobar si la gente me seguía.</p>
+<p>En el taller, como voluntario, expliqué cómo usar el móvil para escuchar la radio, ver la tele o visitar un museo. También me preparé bastante. Pero prefería que alguien saliera sabiendo encontrar la emisora que le gustaba a que nos diera tiempo a repasar todo lo que yo llevaba preparado.</p>
+<p>Sigo queriendo hacerlo bien. Lo que ha cambiado es la pregunta que me hago: antes era «¿cómo me ha salido?». Ahora es «¿qué se llevan quienes me han escuchado?».</p>
+</div>
+<details class="expanded" id="color6-full-prologue"><summary>Leer el capítulo completo</summary><div id="color6-full-text" class="prose long"><p>Puedes hacer una tortilla delante de alguien y darle la vuelta tan bien que parezca fácil. Pero cuando esa persona esté sola en su cocina, con el plato en la mano y la sartén delante, de poco le va a servir recordar lo bien que te salió a ti. Le servirá acordarse de que le enseñaste a mover un poco la sartén para comprobar si la tortilla se despegaba. Ese detalle es lo que se llevó de cocinar contigo.</p>
+<p>Mis padres son profesores. Más de una vez me he planteado dar clase de forma regular, aunque de momento no he encontrado tiempo para hacerlo. Sí he dado algunas clases, y una de las primeras fue justo en el campus de BBVA, el que tanto me había llamado la atención al entrar en el banco. Al principio me imaginaba allí haciendo cursos. No se me había ocurrido que acabaría preparando uno.</p>
+<p>Me acuerdo de los nervios de aquellas primeras formaciones. Me preparaba muchísimo. Quería hacerlo bien y también quería sentir que tenía sentido que fuera yo quien estaba dando la clase. Era el síndrome del impostor, aunque entonces lo que tenía en la cabeza era algo menos solemne: que no me hicieran justo la pregunta que yo no supiera contestar. Con los nervios, estaba más pendiente de no quedarme en blanco que de comprobar si la gente me seguía. Y al acabar me preguntaba, sobre todo, cómo me había salido.</p>
+<p>Años después, como voluntario de la Fundación Cibervoluntarios, di una formación para un grupo de personas con discapacidad sobre cómo usar el móvil. Hablamos de redes sociales y de cómo escuchar la radio, ver la tele o visitar un museo. También me preparé bastante. Menos que aquellas primeras veces, pero bastante. Lo que había cambiado era lo que más me preocupaba: quería llegar a quienes tenía delante y que se llevaran algo que les sirviera.</p>
+<p>A mí me sigue gustando preparar bien las cosas. Lo que intento ahora es empezar por una pregunta: <strong>¿de qué le sirve a quien me escucha?</strong> Si no sé responderla, a lo mejor me conviene dedicar menos tiempo a lo que voy a contar y un poco más a pensar en lo que esa persona querrá hacer después.</p>
+<p>El seis fue el segundo azul. Lo pinté al lado del nueve y en la foto ya se distingue un poco mejor el cielo. Cuando la miro, no me pongo a contar los huecos que rellené. Me fijo en lo que se ve ahora. De una clase me gustaría quedarme con algo parecido: no con todo lo que me dio tiempo a contar, sino con algo que alguien pudo hacer al día siguiente.</p>
+</div></details>
+</article><section class="interaction" aria-labelledby="color6-share-title">
+  <h2 id="color6-share-title">Deja tu pincelada</h2>
+  <p class="panel-copy">Tu reacción me llega por correo, sin nombre ni dirección. No hay un contador público.</p>
+  <p id="color6-feedback-unavailable" class="panel-copy" hidden>Las reacciones y los mensajes aún no están disponibles.</p>
+  <noscript><p class="panel-copy">Activa JavaScript para reaccionar o dejar un mensaje.</p></noscript>
+  <button class="primary" type="button" id="color6-leave-paint" disabled><span aria-hidden="true">👍</span> Me ha gustado</button>
+  <p id="color6-reaction-status" role="status" class="live"></p>
+  <details class="write-note">
+    <summary>Escribir a Pablo</summary>
+    <form id="color6-message-form">
+      <label for="color6-reader-message">Tu mensaje</label>
+      <textarea id="color6-reader-message" required maxlength="1000" rows="4" placeholder="¿Qué te llevas de la lectura? ¿Qué mejorarías?"></textarea>
+      <div class="form-pair">
+        <div><label for="color6-reader-name">Nombre <span>(opcional)</span></label><input id="color6-reader-name" type="text" maxlength="80" autocomplete="off"></div>
+        <div><label for="color6-reader-email">Correo para responder <span>(opcional)</span></label><input id="color6-reader-email" type="email" inputmode="email" maxlength="200" autocomplete="off"></div>
+      </div>
+      <div hidden aria-hidden="true"><label for="color6-website">Deja este campo vacío</label><input id="color6-website" name="website" type="text" autocomplete="off" tabindex="-1"></div>
+      <p class="panel-copy">Recibo tu mensaje por correo. El nombre y tu correo son opcionales; solo los usaré para responderte.</p>
+      <button class="primary" id="color6-send-note" type="submit" disabled>Enviar mensaje</button>
+      <p class="live" role="status" id="color6-message-status"></p>
+    </form>
+  </details>
+  
+</section>
+<p class="continue"><a href="#color-9">← Volver a Color 9</a></p></section><footer class="foot">Pablo Domínguez · Libro en marcha</footer></main><script>
+const pages = [
+  {section: document.getElementById('prologo'), prefix: '', namespace: 'prologo.demo.v1'},
+  {section: document.getElementById('color-9'), prefix: 'color9-', namespace: 'color9.demo.v1'},
+  {section: document.getElementById('color-6'), prefix: 'color6-', namespace: 'color6.demo.v1'}
+];
+const nav = document.querySelector('.book-nav');
+function choosePage() {
+  const active = (pages.find(page => '#'+page.section.id === location.hash) ?? pages[0]).section;
+  for (const {section} of pages) section.hidden = section !== active;
+  for (const link of nav.querySelectorAll('a')) {
+    if(link.hash === '#'+active.id) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  }
+  window.scrollTo(0,0);
+  document.dispatchEvent(new Event('bookpagechange'));
+}
+choosePage();
+window.addEventListener('hashchange',choosePage);
+/* Activar únicamente con la URL /feedback del Worker verificado. */
+const BOOK_FEEDBACK_URL = '';
+const feedbackConfigured = /^https:\/\/[a-z\d-]+(?:\.[a-z\d-]+)+\/feedback$/i.test(BOOK_FEEDBACK_URL);
+
+async function postFeedback(payload) {
+  const reply=await fetch(BOOK_FEEDBACK_URL,{
+    method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify(payload),credentials:'omit',cache:'no-store',
+    signal:AbortSignal.timeout(16000)
+  });
+  if(reply.status===429) throw Error('wait');
+  if(!reply.ok || (await reply.json()).ok!==true) throw Error('send');
+}
+function failure(e) {
+  return e?.message==='wait' ? 'Hay muchos envíos ahora. Prueba más tarde.' : 'No he podido confirmar el envío. Puedes volver a intentarlo.';
+}
+function setupFeedback(section,prefix) {
+  const pick = id => section.querySelector('#'+prefix+id);
+  const reaction=pick('leave-paint'),reactionStatus=pick('reaction-status');
+  const message=pick('message-form'),send=pick('send-note'),messageStatus=pick('message-status');
+  const key='libro.pincelada.'+section.id;
+  const uuid=()=>crypto.randomUUID();
+  let sent=false,reactionId,priorText=null,noteId;
+  try { sent=sessionStorage.getItem(key)==='1'; } catch {}
+  reaction.disabled=!feedbackConfigured || sent;
+  send.disabled=!feedbackConfigured;
+  if(sent) reaction.textContent='Pincelada enviada';
+  if(!feedbackConfigured) {
+    pick('feedback-unavailable').hidden=false;
+    return;
+  }
+  reaction.addEventListener('click',async ()=>{
+    if(sent || reaction.disabled) return;
+    reaction.disabled=true;
+    reactionStatus.textContent='Enviando…';
+    try {
+      reactionId ||= uuid();
+      await postFeedback({type:'reaction',chapter:section.id,id:reactionId,website:''});
+      sent=true;
+      try{sessionStorage.setItem(key,'1');}catch{}
+      reaction.textContent='Pincelada enviada';
+      reactionStatus.textContent='Gracias por tu pincelada.';
+    } catch(e) { reactionStatus.textContent=failure(e);reaction.disabled=false; }
+  });
+  message.addEventListener('submit',async e=>{
+    e.preventDefault();
+    if(send.disabled) return;
+    const comment=pick('reader-message').value.trim();
+    if(!comment){messageStatus.textContent='Escribe un mensaje antes de enviarlo.';return;}
+    const contents={type:'comment',chapter:section.id,message:comment,name:pick('reader-name').value.trim(),email:pick('reader-email').value.trim(),website:pick('website').value};
+    send.disabled=true;messageStatus.textContent='Enviando…';
+    try {
+      const current=JSON.stringify(contents);
+      if(priorText!==current){noteId=uuid();priorText=current;}
+      await postFeedback({...contents,id:noteId});
+      message.reset();noteId=undefined;priorText=null;
+      messageStatus.textContent='Gracias. Tu mensaje se ha enviado.';
+    } catch(e) { messageStatus.textContent=failure(e); }
+    finally {send.disabled=false;}
+  });
+}
+for(const {section,prefix} of pages) setupFeedback(section,prefix);
+</script></body></html>
