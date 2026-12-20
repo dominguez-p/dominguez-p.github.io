@@ -177,7 +177,7 @@ function choosePage() {
 choosePage();
 window.addEventListener('hashchange',choosePage);
 /* Activar únicamente con la URL /feedback del Worker verificado. */
-const BOOK_FEEDBACK_URL = '';
+const BOOK_FEEDBACK_URL = 'https://libro-feedback.pablo-dominguezb.workers.dev/feedback';
 const feedbackConfigured = /^https:\/\/[a-z\d-]+(?:\.[a-z\d-]+)+\/feedback$/i.test(BOOK_FEEDBACK_URL);
 
 async function postFeedback(payload) {
