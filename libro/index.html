@@ -39,8 +39,10 @@
 .write-note[open] form{max-width:65ch;margin-top:.35rem}
  .book-nav a[href="#color-6"][aria-current="page"]{background:#405b77;color:#fff;border-color:#405b77}
 .chapter-links{display:flex;flex-wrap:wrap;column-gap:1.15rem}
+.language-switch{display:inline-flex;align-items:center;gap:.45rem;color:var(--muted);font-size:.875rem;white-space:nowrap;margin-inline-start:auto}.language-switch a{display:inline-flex;align-items:center;min-height:44px;padding-inline:.18rem;color:var(--accent);text-underline-offset:.18em}.language-switch a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.language-switch [aria-current]{color:var(--text);font-weight:650}
+@media(max-width:27rem){.bar .badge{display:none}}
 </style></head>
-<body><header class="bar"><div class="nav"><span class="name">Pablo Domínguez</span><span class="badge">Libro en marcha</span></div></header>
+<body><header class="bar"><div class="nav"><span class="name">Pablo Domínguez</span><span class="badge">Libro en marcha</span><nav class="language-switch" aria-label="Idioma"><span lang="es" aria-current="true">ES</span><span aria-hidden="true">·</span><a data-language-switch href="/libro/en/#prologo" hreflang="en" lang="en" aria-label="English">EN</a></nav></div></header>
 <nav class="book-nav" aria-label="Capítulos del libro"><a href="#prologo">Prólogo</a><a href="#color-9">Color 9</a><a href="#color-6">Color 6</a></nav><main class="measure"><section class="book-section" id="prologo" aria-labelledby="book-title"><article aria-labelledby="book-title"><header class="intro"><p class="eyebrow">Libro en marcha</p><h1 id="book-title">Prólogo</h1><div class="author book-byline"><span>Pablo Domínguez</span><div class="reading-tools"><span class="read-time">1 min de lectura</span><details class="read-later"><summary>Leer después</summary><div class="download-choices"><a href="assets/Prologo.pdf" download="Prologo.pdf">Descargar PDF</a><a href="assets/Prologo-Kindle.epub" download="Prologo-Kindle.epub">Para Kindle <span>(EPUB)</span></a></div></details></div></div></header>
 <div class="pair"><figure><img src="assets/lienzo-inicial.jpg" width="600" height="800" alt="Lienzo numerado sin pintar sobre un caballete, con los pinceles y los dieciocho botes en la mesa"><figcaption>El lienzo antes del primer color.</figcaption></figure><figure><img src="assets/referencia-van-gogh.jpg" width="600" height="800" alt="Imagen de referencia de la terraza iluminada y el cielo azul de Van Gogh"><figcaption>La imagen de referencia del kit.</figcaption></figure></div>
 <div class="prose short" id="brief-text"><p>Pinto por números porque el talento artístico pasó de mi padre a mi hermano y a mí me tocó la paciencia.</p>
@@ -166,6 +168,9 @@ const pages = [
   {section: document.getElementById('color-6'), prefix: 'color6-', namespace: 'color6.demo.v1'}
 ];
 const nav = document.querySelector('.book-nav');
+const languageLink = document.querySelector('[data-language-switch]');
+const alternatePath = languageLink.getAttribute('href').split('#')[0];
+const readingLanguage = document.documentElement.lang === 'en' ? 'en' : 'es';
 function choosePage() {
   const active = (pages.find(page => '#'+page.section.id === location.hash) ?? pages[0]).section;
   for (const {section} of pages) section.hidden = section !== active;
@@ -173,6 +178,7 @@ function choosePage() {
     if(link.hash === '#'+active.id) link.setAttribute('aria-current','page');
     else link.removeAttribute('aria-current');
   }
+  languageLink.href = alternatePath + '#' + active.id;
   window.scrollTo(0,0);
   document.dispatchEvent(new Event('bookpagechange'));
 }
@@ -185,7 +191,7 @@ const feedbackConfigured = /^https:\/\/[a-z\d-]+(?:\.[a-z\d-]+)+\/feedback$/i.te
 async function postFeedback(payload) {
   const reply=await fetch(BOOK_FEEDBACK_URL,{
     method:'POST',headers:{'Content-Type':'application/json'},
-    body:JSON.stringify(payload),credentials:'omit',cache:'no-store',
+    body:JSON.stringify({...payload,lang:readingLanguage}),credentials:'omit',cache:'no-store',
     signal:AbortSignal.timeout(16000)
   });
   if(reply.status===429) throw Error('wait');
@@ -198,7 +204,7 @@ function setupFeedback(section,prefix) {
   const pick = id => section.querySelector('#'+prefix+id);
   const reaction=pick('leave-paint'),reactionStatus=pick('reaction-status');
   const message=pick('message-form'),send=pick('send-note'),messageStatus=pick('message-status');
-  const key='libro.pincelada.'+section.id;
+  const key='libro.pincelada.'+(readingLanguage==='es'?'':'en.')+section.id;
   const uuid=()=>crypto.randomUUID();
   let sent=false,reactionId,priorText=null,noteId;
   try { sent=sessionStorage.getItem(key)==='1'; } catch {}
